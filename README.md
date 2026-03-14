@@ -4,7 +4,7 @@ An interactive dashboard for monitoring UK national wind power generation foreca
 
 ## 🚀 Live Demo
 
-**App URL:** [Deployed on Vercel](#) *(update after deployment)*
+**App URL:** [https://wind-dashboard-one.vercel.app/](https://wind-dashboard-one.vercel.app/)
 
 ## 📁 Project Structure
 
